@@ -12,6 +12,21 @@ and your chats never leave the machine.
 
 Status: work in progress, improved regularly.
 
+## Hardware
+
+Built and tested on:
+
+| | |
+|---|---|
+| Computer | Mac Studio (2026) |
+| Chip | Apple M5 Max |
+| CPU | 18 cores (6 Super + 12 Performance) |
+| GPU | 40 cores (Metal) |
+| Memory | 48 GB unified memory |
+| OS | macOS 27 |
+
+All AI models run locally on this machine. A Mac with less memory works with smaller models.
+
 ## Requirements
 
 - A Mac with Apple Silicon
