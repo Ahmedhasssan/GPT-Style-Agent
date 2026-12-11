@@ -1,0 +1,12 @@
+# Private: Open WebUI database backups hold chats and account details
+backups/
+
+# Local run files
+mlx_server.log
+.mlx_server.pid
+__pycache__/
+*.py[oc]
+.DS_Store
+
+# Raw benchmark answers (the leaderboard files are kept)
+bench/results/results.jsonl

@@ -1,0 +1,65 @@
+[
+  {
+    "tag": "qwen3.8:latest",
+    "digest": "e118e4d12a70",
+    "mlx": false,
+    "gb": 18.0,
+    "context": "256K",
+    "inputs": "Text, Image",
+    "installed": false
+  },
+  {
+    "tag": "flint:latest",
+    "digest": "2a087bdb088a",
+    "mlx": false,
+    "gb": 23.0,
+    "context": "256K",
+    "inputs": "Text",
+    "installed": false
+  },
+  {
+    "tag": "nemotron-3.5-bolt:latest",
+    "digest": "d6d3deeca271",
+    "mlx": false,
+    "gb": 25.0,
+    "context": "256K",
+    "inputs": "Text, Image",
+    "installed": false
+  },
+  {
+    "tag": "muse-glimmer:latest",
+    "digest": "de878ce33ad8",
+    "mlx": false,
+    "gb": 18.0,
+    "context": "128K",
+    "inputs": "Text, Image",
+    "installed": true
+  },
+  {
+    "tag": "ornith-1.5:35b",
+    "digest": "9f3b89b25219",
+    "mlx": false,
+    "gb": 23.0,
+    "context": "256K",
+    "inputs": "Text, Image",
+    "installed": false
+  },
+  {
+    "tag": "lfm3:1.7b-mxfp8",
+    "digest": "4637931b9fcc",
+    "mlx": true,
+    "gb": 2.1,
+    "context": "256K",
+    "inputs": "Text",
+    "installed": false
+  },
+  {
+    "tag": "ornith:latest",
+    "digest": "a75697c14589",
+    "mlx": false,
+    "gb": 5.6,
+    "context": "256K",
+    "inputs": "Text",
+    "installed": false
+  }
+]
